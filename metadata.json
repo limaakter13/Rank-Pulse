@@ -1,0 +1,6 @@
+{
+  "name": "RankPulse Services",
+  "description": "Digital growth agency service catalog, transparent packages, and direct strategist checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
